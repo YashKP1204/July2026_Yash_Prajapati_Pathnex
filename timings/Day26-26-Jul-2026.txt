@@ -1,0 +1,25 @@
+
+
+----------------------------------------
+
+WHOLE DAY SUMMARY 
+
+Learning the Improtance of Kafka and usecase
+
+
+
+=>  10am: 11am
+
+Kafka usecase and Definatino and it architecture
+
+=> 6pm : 8pm
+
+Covering the remaing topics regarding the Kafka 
+----------------------------------------
+
+
+## TOMMORROW's TASK
+
+Upcoming Topi
+Ansible Revision 
+----------------------------------------
