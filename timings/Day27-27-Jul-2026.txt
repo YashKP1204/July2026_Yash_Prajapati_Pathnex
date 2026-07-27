@@ -1,0 +1,37 @@
+
+
+----------------------------------------
+
+WHOLE DAY SUMMARY 
+
+So today i started a production level project that basically comprise of Terraform and ansible 
+I am Covering all the major aspects of this two tools , such that i can get a practical exposure to 
+how to use it in real life , I am Learning while get hands on to a project, 
+
+
+=>  10am: 12pm
+
+Planned the entire project workflow and initiated the git
+Created a sprint based progress tracking structure with tracking of code after each sprint 
+get completed .
+
+=> 1pm : 6pm
+
+Started building the project , configuring the pre-requisites 
+Creating the structure of project , initialize the terraform directory 
+Provision the VPC , EC2 , Route tables, routes,  route association , 
+Modularizing the infrastructure for reusablility and ease of maintaining the code
+
+=> 7-9 
+
+Learning about todays session , how ssl/tls secures the communication between client and server 
+
+differnt encryption type and fundamental of cryptography
+
+
+## TOMMORROW's TASK
+
+Upcoming Topic
+Project Continusion 
+Revising the CI/CD 
+----------------------------------------
