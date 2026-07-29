@@ -1,0 +1,47 @@
+
+
+----------------------------------------
+
+WHOLE DAY SUMMARY 
+
+I continued learning and Implementing the Learning to my project
+
+=>  10am: 1pm
+
+Yesterday i completedthe phase 1  , today i revised the ansible important concepts 
+Basics of Ansible 
+Agentless architecture 
+Playbook , inventory 
+Pull vs Push based module
+Dif puppet/chef/ansible/saltstack
+
+
+
+=> 2pm : 3pm
+
+Focusing on communication engineering , 
+the art of framing sentence 
+
+Steps to frame a proper speech 
+Trying to face interview based scenario to answert questions
+
+
+
+=> 3:30 pm 6pm  
+
+Continue learning the ansible 
+
+Roles
+Modules ( service , state, files , user , command , shell , var , raw )
+Inventory host groups , 
+variables used inside the inventory 
+Server based arguments , username ,  key_name , etc..
+
+
+
+## TOMMORROW's TASK
+
+Upcoming Topic
+Project Continusion 
+Revising the CI/CD (dued)
+----------------------------------------
