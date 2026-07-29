@@ -1,0 +1,67 @@
+# Serverless Scaling with Lamda and DynamoDB
+
+# Ansible - Deploy Serverless Lamda Functions
+
+- name: Deploye serverless Lamda function 
+  hosts: localhost
+  tasks: 
+    - name: Create Lamda Function 
+      command: aws lamda create-function --function-name pathnex-lamda --runtime nodejs14.x --role ars:aws:iam::123456789012:role/lamda-role --handler index.handler --zip-file fileb://lamda.zip 
+
+# Terraform - Create DynamoDB Table for Serverless Application 
+
+resource 'aws_dynamo_table" "pathnex_table" {
+    name = "pathnex-table" 
+    hash_key = "id" 
+    billing_mode = "PAY_PER_REQUEST" 
+    attribute {
+        name = "id" 
+        type = "S"
+    }
+}
+
+# Kubernetes - Deploy Serverless using Kubeless
+
+apiVersion: kubeless.io/v1beta1
+kind: Function
+metadata: 
+    name: pathnex-lambda
+    namespace: default 
+spec: 
+    runtime: nodejs14
+    handler: index.handler
+    function: | 
+       module.exports = function(event, context) {
+        context.succeed('Hello World');
+       }
+
+# Jenkinsfile - Lamda Function Deployment pipeline
+
+pipeline {
+    agent any 
+    stages {
+        stage('Build'){
+            steps {
+                echo "Building Lamda Function package...." 
+                sh 'zip -r lambda.zip lambda/'
+            }
+        }
+        stage('Deploy to Lamda'){
+            steps {
+                script {
+                    sh 'aws lambda update-function-code --function-name pathnex-lambda --zip-file fileb://lambda.zip' 
+                }
+            }
+        }
+    }
+}
+
+# Docker 
+# docker Exec & Resource limits 
+
+docker exec -it pathnex-nginx bash
+docker stats
+
+# Bash 
+
+dockere run -d --memory="512m" --cpus="1.0" nginx
