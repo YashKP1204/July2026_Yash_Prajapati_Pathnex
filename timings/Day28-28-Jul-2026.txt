@@ -1,0 +1,47 @@
+
+
+----------------------------------------
+
+WHOLE DAY SUMMARY 
+
+So today i continued building my project , i took the whole day to actually learn and implement the terraform commands
+and practises , so with today i completed my second sprint of the project of provisioning the entire infrastrucuture needed to 
+configure the servers.
+
+Yesterday i Just wrote the code and did not actually provisioned the infra , but today i actually connected the dots
+
+=>  11am: 1pm
+
+Initiated the new branch and started working on the modules. 
+Implementing Learnig while practising. 
+Covering the interview question with the implementation 
+
+
+=> 1pm : 6pm
+
+Started Connecting the Root module with the child modules, 
+
+rerun the tf init for actually intitalizing the modules 
+Resolved the Conflict faced by manually coding. 
+
+Used tf init , fmt , validate , plan , plan -out=tfplan , tf apply tfplan 
+
+Covered Major Production practise of breaking the huge code into modules and connecting them together , 
+
+Understanding how the terraform implicitly manages the dependency of infra object 
+
+vpc=> (igw,subnets , security groups) => route ,route-tabels, route-table-association => ec2 
+
+Project tagging to the resources for managing the resource according to the project and environment
+
+
+=> 7-9 
+
+Learning about todays session , SRE and SRE PRACTISES AND NECESSARY CONCEPTS
+
+## TOMMORROW's TASK
+
+Upcoming Topic
+Project Continusion 
+Revising the CI/CD (dued)
+----------------------------------------
